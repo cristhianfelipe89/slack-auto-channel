@@ -1,0 +1,38 @@
+# Entorno virtual
+venv/
+.venv/
+
+# Archivos de configuración privados
+.env
+*.log
+run_slack_auto.bat
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# Archivos temporales
+*.swp
+*.swo
+*.tmp
+
+# Archivos de sistema Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.iml
+
+# Archivos de Jupyter
+.ipynb_checkpoints/
+
+# Archivos de compilación
+build/
+dist/
+*.egg-info/
